@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerical Red Flags & Vibes</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="p-4 md:p-8">
+
+<div class="max-w-4xl mx-auto">
+
+    <!-- Header -->
+    <header class="text-center mb-12 floating">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 italic uppercase">
+            Numerical <br><span class="gradient-text">Red Flags</span> & Vibes
+        </h1>
+        <p class="text-gray-600 text-lg">Pick your birth date (1–31)</p>
+    </header>
+
+    <!-- Grid -->
+    <div id="grid" class="grid grid-cols-4 md:grid-cols-7 gap-3 mb-16"></div>
+
+    <!-- Modal -->
+    <div id="vibe-modal" class="hidden fixed inset-0 bg-black/40 flex items-center justify-center">
+        <div class="glass p-6 rounded-3xl text-center max-w-md w-full relative">
+
+            <button onclick="closeModal()" class="absolute right-4 top-2 text-2xl">×</button>
+
+            <img id="vibe-image" class="w-40 h-40 mx-auto rounded-xl mb-4 object-cover">
+            
+            <h2 id="vibe-category" class="text-2xl font-bold"></h2>
+            <p id="vibe-number" class="text-sm mb-2"></p>
+            <p id="vibe-trait" class="italic text-gray-700"></p>
+
+            <button onclick="closeModal()" class="mt-4 bg-black text-white px-4 py-2 rounded-xl">
+                VIBE CHECKED
+            </button>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

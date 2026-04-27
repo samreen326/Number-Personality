@@ -1,0 +1,80 @@
+/* BASE */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+}
+
+/* GLASS EFFECT */
+.glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* BUTTON BASE */
+.vibe-card {
+    transition: all 0.3s ease;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* 🎨 COLOR VARIANTS */
+.vibe-card:nth-child(5n+1) {
+    background: linear-gradient(135deg, #FF0080, #FF8C00);
+}
+.vibe-card:nth-child(5n+2) {
+    background: linear-gradient(135deg, #7928CA, #0070F3);
+}
+.vibe-card:nth-child(5n+3) {
+    background: linear-gradient(135deg, #00C9A7, #92FE9D);
+}
+.vibe-card:nth-child(5n+4) {
+    background: linear-gradient(135deg, #F7971E, #FFD200);
+}
+.vibe-card:nth-child(5n+5) {
+    background: linear-gradient(135deg, #FF4E50, #F9D423);
+}
+
+/* ✨ HOVER MAGIC */
+.vibe-card:hover {
+    transform: scale(1.1) translateY(-6px);
+    filter: brightness(1.1);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* CLICK */
+.vibe-card:active {
+    transform: scale(0.95);
+}
+
+/* IMAGE */
+#vibe-image {
+    border: 4px solid white;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    background: #eee;
+}
+
+/* MODAL */
+#vibe-modal .glass {
+    background: rgba(255,255,255,0.95);
+}
+
+/* GRADIENT TEXT */
+.gradient-text {
+    background: linear-gradient(90deg, #FF0080, #7928CA, #0070F3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* FLOATING HEADER */
+.floating {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-10px); }
+}
